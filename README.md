@@ -3,7 +3,6 @@
 A modular English-to-Spanish translator built from scratch with Python and PyTorch.
 The project implements the encoder-decoder Transformer architecture without using
 PyTorch's built-in Transformer, encoder, decoder, or multi-head attention modules.
-See [PROJECT_FILE_GUIDE.md](PROJECT_FILE_GUIDE.md) for a file-by-file inventory.
 
 ## Project Objective
 
