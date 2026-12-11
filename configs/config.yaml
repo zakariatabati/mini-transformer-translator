@@ -1,0 +1,24 @@
+seed: 42
+
+model:
+  encoder_layers: 2
+  decoder_layers: 2
+  d_model: 128
+  num_heads: 4
+  d_ff: 512
+  dropout: 0.1
+
+training:
+  batch_size: 32
+  learning_rate: 0.0003
+  epochs: 20
+  gradient_clip_norm: 1.0
+
+data:
+  max_sequence_length: 64
+  tokenizer_vocab_size: 8000
+  train_ratio: 0.8
+  validation_ratio: 0.1
+  test_ratio: 0.1
+
+device: auto

@@ -1,0 +1,10 @@
+torch
+datasets
+tokenizers
+numpy
+pandas
+matplotlib
+pyyaml
+tqdm
+sacrebleu
+pytest
